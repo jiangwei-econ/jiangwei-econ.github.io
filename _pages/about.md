@@ -65,7 +65,7 @@ Working Papers
 
 Conference Presentations
 ======
-1. 2026 Academic Annual Meeting of the China Information Economics Society. "Social Learning with Cognitive Hierarchy"
+1. 2026 Academic Annual Meeting of the China Information Economics Society, November 2026, Chengdu. "Social Learning with Cognitive Hierarchy"
 
 1. 8th Future Economists Forum with *Excellent Award*, December 2025, Beijing. "Procrastination Meets Uncertainty: A Dynamic Information Design Approach"
 

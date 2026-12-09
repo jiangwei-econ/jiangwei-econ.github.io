@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 
-I am currently a research assistant professor at GSSEM, Donghua University, Shanghai, China. 
+I am currently a research assistant professor at *GSSEM, Donghua University*, Shanghai, China. 
 
 Email: jiangwei_econ@dhu.edu.cn
 
